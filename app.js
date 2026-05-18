@@ -18,6 +18,9 @@ const STATE = {
   quizWrong: 0,
   quizAnswered: false,
   ttsUtterance: null,
+  timerInterval: null,
+  timerSeconds: 120,
+  timerRunning: false,
 };
 
 // ── DOM helpers ────────────────────────────────
@@ -33,6 +36,7 @@ window.addEventListener('DOMContentLoaded', () => {
   buildFlashcardFilters();
   buildQuizFilters();
   bindGlobalEvents();
+  updateTimerUI();
   setTimeout(() => {
     const ls = $('#loading-screen');
     ls.classList.add('fade-out');
@@ -154,6 +158,13 @@ function bindGlobalEvents() {
   // TTS
   $('#tts-btn').addEventListener('click', startTTS);
   $('#tts-stop-btn').addEventListener('click', stopTTS);
+
+  // Speech timer
+  $('#open-timer-btn').addEventListener('click', openTimerPopup);
+  $('#timer-popup-close').addEventListener('click', closeTimerPopup);
+  $('#timer-start-btn').addEventListener('click', startSpeechTimer);
+  $('#timer-stop-btn').addEventListener('click', pauseSpeechTimer);
+  $('#timer-reset-btn').addEventListener('click', resetSpeechTimer);
 
   // Mark studied
   $('#mark-studied-btn').addEventListener('click', () => {
@@ -315,8 +326,43 @@ function openChapter(chId) {
       </div>
     </div>
     <div class="ch-overview">${ch.overview}</div>
-    ${ch.chapterSpeech ? `<div class="ch-speech-btn-row"><button class="btn-primary" onclick="openChapterSpeechModal()">🎤 Full Chapter Speech</button></div>` : ''}
+    <div class="ch-speech-btn-row">
+      ${ch.chapterSpeech ? `<button class="btn-primary" onclick="openChapterSpeechModal()">🎤 Full Chapter Speech</button>` : ''}
+      ${ch.notes ? `<button class="btn-secondary" id="notes-toggle-btn" onclick="toggleChapterNotes()">📝 Full Notes</button>` : ''}
+    </div>
   `;
+
+  // Notes panel
+  const existingNotes = document.getElementById('chapter-notes-panel');
+  if (existingNotes) existingNotes.remove();
+  if (ch.notes && ch.notes.length) {
+    const panel = document.createElement('div');
+    panel.id = 'chapter-notes-panel';
+    panel.className = 'chapter-notes-panel hidden';
+    panel.innerHTML = `
+      <div class="notes-panel-header">
+        <h3>📝 Chapter ${ch.id} — Full Study Notes</h3>
+        <button class="notes-close-btn" onclick="toggleChapterNotes()">✕ Close</button>
+      </div>
+      ${ch.notes.map(section => `
+        <div class="notes-section">
+          <h4 class="notes-section-heading">${section.heading}</h4>
+          <ul class="notes-points-list">
+            ${section.points.map(p => `<li>${p}</li>`).join('')}
+          </ul>
+        </div>
+      `).join('')}
+    `;
+    $('#topics-list').before(panel);
+  }
+
+  window.toggleChapterNotes = function() {
+    const panel = document.getElementById('chapter-notes-panel');
+    if (!panel) return;
+    const hidden = panel.classList.toggle('hidden');
+    const btn = document.getElementById('notes-toggle-btn');
+    if (btn) btn.textContent = hidden ? '📝 Full Notes' : '📝 Hide Notes';
+  };
 
   // Topics list
   const list = $('#topics-list');
@@ -478,6 +524,7 @@ window.openSpeechModal = function() {
   const topic = STATE.currentTopic;
   $('#modal-title').textContent = `🎤 ${topic.title}`;
   $('#speech-text').textContent = topic.speech;
+  resetSpeechTimer();
   $('#speech-modal').classList.remove('hidden');
   document.body.style.overflow = 'hidden';
 };
@@ -487,12 +534,14 @@ window.openChapterSpeechModal = function() {
   if (!ch || !ch.chapterSpeech) return;
   $('#modal-title').textContent = `🎤 Chapter ${ch.id}: ${ch.title} — Full Chapter Speech`;
   $('#speech-text').textContent = ch.chapterSpeech;
+  resetSpeechTimer();
   $('#speech-modal').classList.remove('hidden');
   document.body.style.overflow = 'hidden';
 };
 
 function closeModal() {
   stopTTS();
+  stopSpeechTimer();
   $('#speech-modal').classList.add('hidden');
   document.body.style.overflow = '';
 }
@@ -527,6 +576,73 @@ function stopTTS() {
   if ('speechSynthesis' in window) window.speechSynthesis.cancel();
   $('#tts-btn').classList.remove('hidden');
   $('#tts-stop-btn').classList.add('hidden');
+}
+
+// ── Speech Timer ────────────────────────────────
+function formatTime(secs) {
+  const m = Math.floor(secs / 60);
+  const s = secs % 60;
+  return `${m}:${String(s).padStart(2, '0')}`;
+}
+function updateTimerUI() {
+  const display = $('#timer-display');
+  const fill = $('#timer-track-fill');
+  display.textContent = formatTime(STATE.timerSeconds);
+  const pct = (STATE.timerSeconds / 120) * 100;
+  fill.style.width = pct + '%';
+  display.classList.remove('timer-warn', 'timer-done');
+  fill.classList.remove('timer-warn', 'timer-done');
+  if (STATE.timerSeconds <= 0) {
+    display.classList.add('timer-done');
+    fill.classList.add('timer-done');
+  } else if (STATE.timerSeconds <= 30) {
+    display.classList.add('timer-warn');
+    fill.classList.add('timer-warn');
+  }
+}
+function openTimerPopup() {
+  $('#timer-popup').classList.remove('hidden');
+}
+function closeTimerPopup() {
+  $('#timer-popup').classList.add('hidden');
+}
+function startSpeechTimer() {
+  if (STATE.timerRunning || STATE.timerSeconds <= 0) return;
+  STATE.timerRunning = true;
+  $('#timer-start-btn').classList.add('hidden');
+  $('#timer-stop-btn').classList.remove('hidden');
+  $('#timer-reset-btn').classList.remove('hidden');
+  STATE.timerInterval = setInterval(() => {
+    STATE.timerSeconds--;
+    updateTimerUI();
+    if (STATE.timerSeconds <= 0) {
+      clearInterval(STATE.timerInterval);
+      STATE.timerRunning = false;
+      $('#timer-stop-btn').classList.add('hidden');
+      showToast("⏰ Time's up!", 'warn');
+    }
+  }, 1000);
+  updateTimerUI();
+}
+function pauseSpeechTimer() {
+  if (!STATE.timerRunning) return;
+  clearInterval(STATE.timerInterval);
+  STATE.timerRunning = false;
+  $('#timer-start-btn').classList.remove('hidden');
+  $('#timer-stop-btn').classList.add('hidden');
+  updateTimerUI();
+}
+function stopSpeechTimer() {
+  clearInterval(STATE.timerInterval);
+  STATE.timerRunning = false;
+}
+function resetSpeechTimer() {
+  stopSpeechTimer();
+  STATE.timerSeconds = 120;
+  $('#timer-start-btn').classList.remove('hidden');
+  $('#timer-stop-btn').classList.add('hidden');
+  $('#timer-reset-btn').classList.add('hidden');
+  updateTimerUI();
 }
 
 // ── Flashcards ──────────────────────────────────

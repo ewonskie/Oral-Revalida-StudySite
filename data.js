@@ -27,6 +27,61 @@ Finally, the chapter introduces the ethical frameworks that will guide analysis 
 These frameworks are not competing enemies; they are complementary lenses. A skilled ethical reasoner applies multiple frameworks, notices where they converge, and carefully weighs competing considerations where they diverge.
 
 In summary, Chapter 1 establishes three pillars: an appreciation of how fast technology changes our world; a habit of watching for unintended consequences; and a toolkit of ethical frameworks with which to evaluate those changes. Every chapter that follows will build on these foundations. The central message is simple but urgent: as computing technology becomes ever more powerful, the ethical responsibility of those who design, deploy, and use it grows correspondingly. Thank you.`,
+    notes: [
+      {
+        heading: "The Pace of Technological Change",
+        points: [
+          "Moore's Law: transistor count on a chip doubles approximately every 2 years, driving exponential increases in computing power and storage capacity.",
+          "Computing power available for a given price doubles roughly every 18–24 months while size and energy consumption fall—a trend with no historical precedent in any other industry.",
+          "Computers shrank from room-sized mainframes in the 1950s → personal computers in the 1980s → smartphones in the 2000s → wearables and IoT devices today.",
+          "Technology lag: laws, ethical frameworks, and social norms evolve far more slowly than the technology itself. A statute written before smartphones existed may be wholly inadequate to address digital-era problems.",
+          "Implication for professionals: computing practitioners must proactively anticipate ethical implications rather than waiting for society to catch up."
+        ]
+      },
+      {
+        heading: "Unexpected Developments & Unintended Consequences",
+        points: [
+          "Every major technology produces consequences its designers did not anticipate. The internet was designed for resilience in military communication—its creators did not foresee social media, ransomware, or misinformation at scale.",
+          "Self-driving vehicles: promise to reduce the 94% of accidents caused by human error, but introduce new moral dilemmas (who is liable when an autonomous car crashes?) and the 'trolley problem' (how should an AV be programmed to decide who is harmed in an unavoidable collision?).",
+          "Internet of Things (IoT): billions of internet-connected everyday objects (appliances, medical devices, vehicles) create vast new surfaces for cyberattacks and privacy violations.",
+          "Social media: designed for connection, but also enabled unprecedented surveillance capitalism, political polarization, coordinated disinformation, and mental health harm.",
+          "Lesson: developers have a responsibility to conduct proactive 'ethical stress-testing' of their technologies before deployment, not only after harms materialize."
+        ]
+      },
+      {
+        heading: "Recurring Themes in Computing Ethics",
+        points: [
+          "Double-edged sword: nearly every powerful technology can be used for good or harm. The same encryption that protects dissidents also shields criminals. The same drone technology that delivers medicine can deliver weapons.",
+          "Power shifts: technology often concentrates power—in corporations, governments, or individuals—unless actively governed otherwise. Whoever controls the platform controls the information environment.",
+          "Tension between individual rights and collective goods: privacy vs. public safety; free expression vs. protection from harassment; innovation vs. stability.",
+          "Changing norms: what is technically possible changes what is morally expected. Once mass surveillance becomes possible, societies must decide whether it is acceptable—a question that did not exist before digital technology.",
+          "Globalization of impact: a software bug in California can crash systems in Tokyo. Ethical standards and legal frameworks must increasingly operate internationally."
+        ]
+      },
+      {
+        heading: "Ethical Frameworks",
+        points: [
+          "Utilitarianism: evaluate actions by their consequences—choose the action that produces the greatest good for the greatest number. Useful for policy analysis. Weakness: can justify harming minorities for majority benefit.",
+          "Kantian (Deontological) Ethics: some actions are inherently right or wrong regardless of consequences. The Categorical Imperative: act only according to rules you could will to be universal laws. Focuses on duties and rights. Weakness: can be rigid when rules conflict.",
+          "Virtue Ethics: focus not on rules or outcomes but on the character of the moral agent. What would a person of integrity and practical wisdom do? Strength: captures the importance of professional character.",
+          "Contractarianism (Rawls): principles are just if rational people would agree to them from behind a 'veil of ignorance'—not knowing their position in society. Strong basis for fairness and non-discrimination.",
+          "Applying frameworks: skilled ethical reasoning uses multiple lenses. Where frameworks converge, confidence in a conclusion is higher. Where they diverge, the tension must be carefully weighed.",
+          "No framework is complete alone—each captures important moral intuitions and has blind spots."
+        ]
+      },
+      {
+        heading: "Key Terms — Chapter 1",
+        points: [
+          "Moore's Law — Transistor count doubles ~every 2 years.",
+          "Technology Lag — Gap between tech change and societal/legal adaptation.",
+          "IoT (Internet of Things) — Network of internet-connected everyday devices.",
+          "Utilitarianism — Greatest good for the greatest number.",
+          "Categorical Imperative — Act only by rules you could universalize (Kant).",
+          "Veil of Ignorance — Rawls: design principles without knowing your social position.",
+          "Chilling Effect — Surveillance causes people to self-censor or alter behavior."
+        ]
+      }
+    ],
     topics: [
       {
         id: "1.1",
@@ -195,6 +250,85 @@ There are genuine tensions at the heart of privacy. Law enforcement argues that 
 The frameworks from Chapter 1 apply here powerfully. A utilitarian calculation must weigh the aggregate security benefit of surveillance against the aggregate harm of chilling free expression and enabling abuses. Kantian ethics demands we ask whether treating every citizen as a surveillance subject respects human dignity. A contractarian would ask: what privacy protections would we choose if we didn't know whether we would be the surveiller or the surveilled?
 
 In summary, Chapter 2 teaches us that privacy is not merely a personal preference—it is a structural prerequisite for freedom, democracy, and human dignity. As data collection expands and surveillance capabilities grow, the legal and ethical frameworks protecting privacy must evolve with equal urgency. Thank you.`,
+    notes: [
+      {
+        heading: "What is Privacy & Why It Matters",
+        points: [
+          "Privacy: the ability of individuals to control information about themselves. It underpins autonomy, dignity, and the freedom to develop identity without external scrutiny.",
+          "Four categories of privacy: information privacy (control over personal data), bodily privacy (freedom from physical intrusion), communications privacy (confidentiality of messages), and locational privacy (control over movement records).",
+          "Chilling effect: when people know they are being watched, they self-censor and alter behavior—even if they are doing nothing wrong. Mass surveillance undermines free expression and political participation.",
+          "Privacy is a social good, not just an individual preference: free societies depend on citizens' ability to organize, dissent, and communicate without fear of surveillance.",
+          "Warren & Brandeis (1890): coined 'the right to be let alone' as the foundational concept of modern privacy law—well before digital technology existed."
+        ]
+      },
+      {
+        heading: "Privacy Threats from Private Businesses",
+        points: [
+          "Surveillance capitalism: the business model of the modern internet relies on collecting, analyzing, and selling users' behavioral data to advertisers and third parties.",
+          "Data brokers: companies that aggregate personal data from hundreds of sources—social media, public records, loyalty cards, app usage—and sell detailed profiles without individuals' knowledge.",
+          "Location data: smartphone GPS enables companies to reconstruct daily routines, religious attendance, medical visits, and political activities from location traces alone.",
+          "Social media profiling: platforms analyze likes, shares, scroll time, and interpersonal networks to infer personality traits, political views, and emotional states with high accuracy.",
+          "Cookies and tracking: web cookies, browser fingerprinting, and cross-site tracking scripts follow users across the internet, often without meaningful disclosure."
+        ]
+      },
+      {
+        heading: "Government Surveillance",
+        points: [
+          "Fourth Amendment: protects U.S. citizens from 'unreasonable searches and seizures' and requires warrants supported by probable cause. Applied to digital data through evolving court interpretations.",
+          "Third-party doctrine: information voluntarily shared with a third party (bank records, phone metadata) traditionally carries no Fourth Amendment protection. This doctrine is increasingly strained in the internet age.",
+          "PRISM program (revealed 2013 by Snowden): NSA collected internet communications data—email, chat, video—from major U.S. tech companies under broad secret court orders. Sparked global debate over mass surveillance.",
+          "Carpenter v. United States (2018): Supreme Court held that long-term cell phone location data requires a warrant, limiting the third-party doctrine for historical digital location records.",
+          "Foreign Intelligence Surveillance Act (FISA) & FISA Court: secret judicial body that approves government surveillance requests in national security cases—criticized for lack of transparency and adversarial review."
+        ]
+      },
+      {
+        heading: "Legal Protections for Privacy",
+        points: [
+          "GDPR (General Data Protection Regulation, EU, 2018): world's strongest privacy framework. Key rights: access, correction, deletion ('right to be forgotten'), data portability, and restriction of processing. Requires explicit consent. Fines up to €20M or 4% of global revenue.",
+          "No comprehensive U.S. federal privacy law (as of text). Instead, a sector-specific patchwork:",
+          "  – HIPAA: health records.",
+          "  – GLBA: financial data.",
+          "  – COPPA: children's online data (under 13).",
+          "  – FERPA: student education records.",
+          "Privacy Act of 1974: governs federal agency records about individuals.",
+          "California Consumer Privacy Act (CCPA): strongest U.S. state privacy law—gives California residents rights to know, delete, and opt out of sale of personal data."
+        ]
+      },
+      {
+        heading: "Technical Privacy Protections",
+        points: [
+          "End-to-end encryption (E2EE): ensures only sender and intended recipient can read a message. Used by Signal, WhatsApp, and iMessage. Governments and law enforcement strongly oppose strong E2EE (the 'going dark' problem).",
+          "VPN (Virtual Private Network): encrypts internet traffic and masks IP address from ISPs and government surveillance.",
+          "Tor Network: routes traffic through multiple relay nodes to provide strong anonymity; used by journalists, dissidents, and privacy advocates.",
+          "Privacy-preserving browsers and search engines (Firefox, Brave, DuckDuckGo): reduce tracking by blocking cookies and fingerprinting.",
+          "Data minimization: engineering principle of collecting only the data strictly necessary for a function—reduces privacy risk by not retaining unnecessary information."
+        ]
+      },
+      {
+        heading: "Key Tensions & Ethical Analysis",
+        points: [
+          "Law enforcement vs. privacy: investigators argue that encryption 'going dark' shields criminals and terrorists. Privacy advocates respond that backdoors inevitably weaken security for everyone.",
+          "Public health vs. privacy: contact tracing, disease surveillance, and health databases require personal data—raising consent and security concerns.",
+          "Security vs. convenience: strong privacy protections often require technical steps (strong passwords, E2EE) that most users do not take.",
+          "Utilitarian analysis: aggregate surveillance benefits (crime prevention) must be weighed against aggregate harms (chilling effect on free expression, risk of abuse, discriminatory targeting).",
+          "Kantian analysis: treating citizens as subjects of mass surveillance without consent fails to respect them as autonomous persons.",
+          "Contractarian analysis: rational people behind a 'veil of ignorance' would likely choose strong privacy protections, not knowing whether they would be the surveiller or the surveilled."
+        ]
+      },
+      {
+        heading: "Key Terms — Chapter 2",
+        points: [
+          "Chilling Effect — Surveillance causing self-censorship or behavioral change.",
+          "Surveillance Capitalism — Business model based on harvesting and monetizing user behavioral data.",
+          "Data Broker — Company that collects and sells personal data profiles.",
+          "Fourth Amendment — U.S. constitutional protection against unreasonable searches.",
+          "GDPR — EU's comprehensive data protection regulation (2018).",
+          "HIPAA — U.S. law protecting health records.",
+          "End-to-End Encryption — Only sender and recipient can read messages.",
+          "Third-Party Doctrine — Data shared with third parties has reduced Fourth Amendment protection."
+        ]
+      }
+    ],
     topics: [
       {
         id: "2.1",
@@ -402,6 +536,71 @@ The global dimension is critical. China operates the Great Firewall, one of the 
 Finally, net neutrality holds that internet service providers must treat all internet traffic equally, regardless of its source, destination, or content. Without it, ISPs could slow Netflix while promoting their own streaming service, or charge extra for accessing political websites they disagree with. The United States has swung back and forth on net neutrality through successive administrations; most other democracies have stronger protections in law.
 
 In summary, Chapter 3 reveals that free expression online is not a simple matter of government censorship versus free speech. It involves complex interactions between platform algorithms, corporate moderation policies, national laws, and global power dynamics. Navigating these tensions thoughtfully requires clear principles, careful institutional design, and constant vigilance. Thank you.`,
+    notes: [
+      {
+        heading: "First Amendment Framework in Cyberspace",
+        points: [
+          "First Amendment (U.S.): Congress shall make no law abridging freedom of speech or of the press. Protects against government censorship—not private platform moderation.",
+          "Categories of unprotected speech (narrow exceptions): incitement to imminent lawless action, true threats, obscenity, child pornography, defamation, and fraud.",
+          "Courts have generally extended First Amendment protections to online speech. Reno v. ACLU (1997): Supreme Court struck down the Communications Decency Act's anti-indecency provisions as unconstitutional.",
+          "The internet has created a global 'marketplace of ideas' but also a global distribution network for harmful content—the same channel.",
+          "Key distinction: private platforms are not bound by the First Amendment. When Facebook removes a post, it is exercising its own speech rights, not violating yours."
+        ]
+      },
+      {
+        heading: "Section 230 & Platform Liability",
+        points: [
+          "Section 230 of the Communications Decency Act (1996): platforms are not treated as publishers of user-generated content and cannot be held liable for most third-party posts.",
+          "Section 230 also allows platforms to moderate 'in good faith' without losing their immunity—they can remove harmful content without becoming legally responsible for everything else.",
+          "Section 230 is considered one of the most important laws enabling the modern internet. Without it, platforms would either remove nearly all content (to avoid liability) or remove nothing.",
+          "Growing criticism of Section 230: some argue it gives platforms too little accountability for hosting harmful content (harassment, disinformation, illegal material). Others argue weakening it would destroy small platforms and harm free speech.",
+          "Reform proposals: require platforms to remove illegal content promptly, limit immunity for algorithmic amplification, create distinctions based on platform size."
+        ]
+      },
+      {
+        heading: "Controlling Harmful & Unwanted Speech",
+        points: [
+          "Spam: unsolicited bulk email. Once threatened to make email unusable. The CAN-SPAM Act (2003) established legal standards; technical filtering solutions (spam classifiers) largely solved the problem.",
+          "Hate speech: speech that attacks groups based on race, religion, gender, sexual orientation, etc. U.S. law protects most hate speech unless it crosses into direct threats or incitement. European countries (Germany, France) criminalize certain forms.",
+          "Harassment and cyberbullying: coordinated online harassment campaigns (pile-ons) have driven journalists, researchers, and ordinary users off platforms. Section 230 has been criticized for shielding platforms that profit from viral harassment.",
+          "Misinformation and disinformation: false information (misinformation) and deliberately false information (disinformation) spread faster than corrections on algorithmic platforms. Platform algorithms optimized for engagement reward emotionally charged, outrage-inducing content.",
+          "Content moderation at scale: major platforms handle billions of posts daily—impossible to review individually. Automated systems have high error rates; human moderators suffer severe psychological harm."
+        ]
+      },
+      {
+        heading: "Anonymity, Whistleblowers & Leaks",
+        points: [
+          "Value of anonymity: protects whistleblowers, political dissidents in authoritarian states, abuse survivors, LGBTQ+ youth in unsupportive communities, and undercover journalists. The Federalist Papers were published pseudonymously.",
+          "Risks of anonymity: enables trolling, death threats, coordinated harassment, and radicalization without accountability.",
+          "Whistleblowing: disclosure of wrongdoing to the public or authorities. Protected in many contexts by law (e.g., Sarbanes-Oxley, Dodd-Frank for financial fraud). Snowden leaked NSA surveillance programs—hailed as hero by some, prosecuted as traitor by others.",
+          "WikiLeaks: published classified diplomatic cables, military logs, and other sensitive material. Raised questions about the limits of press freedom when disclosure endangers individuals.",
+          "The Pentagon Papers (1971): Daniel Ellsberg leaked classified Vietnam War studies. The Supreme Court upheld the right to publish (New York Times v. United States). Remains foundational precedent for press freedom."
+        ]
+      },
+      {
+        heading: "Global Censorship & Net Neutrality",
+        points: [
+          "Great Firewall of China: the most sophisticated internet censorship system in the world. Blocks Google, Facebook, YouTube, Twitter, and most Western news. Filters content for political keywords. Used by over 1 billion people.",
+          "Internet shutdowns: governments physically cut off internet access during protests or elections (Ethiopia, Iran, Myanmar). Internet Society tracks hundreds of shutdowns annually.",
+          "Net Neutrality: the principle that ISPs must treat all internet traffic equally—not throttle, block, or create paid 'fast lanes' for favored content or services.",
+          "FCC's 2015 Open Internet Order established net neutrality rules; rolled back in 2017 under FCC Chairman Ajit Pai. Ongoing political and legal battles at state and federal level.",
+          "Without net neutrality, ISPs could theoretically degrade competitors' streaming services, charge extra for social media access, or block political content—threatening both competition and free expression."
+        ]
+      },
+      {
+        heading: "Key Terms — Chapter 3",
+        points: [
+          "First Amendment — U.S. constitutional protection of free speech from government censorship.",
+          "Section 230 — Shields platforms from liability for user content; allows good-faith moderation.",
+          "Hate Speech — Speech attacking groups based on identity characteristics.",
+          "Disinformation — Deliberately false information spread to deceive.",
+          "Anonymity — Ability to communicate without revealing identity.",
+          "Whistleblower — Person who exposes organizational wrongdoing to the public.",
+          "Net Neutrality — ISPs must treat all internet traffic equally.",
+          "Great Firewall — China's national internet censorship and surveillance system."
+        ]
+      }
+    ],
     topics: [
       {
         id: "3.1",
@@ -571,6 +770,85 @@ The free and open-source software movements represent a creative response to int
 Software patents present a third intellectual property dimension. Unlike copyright, which protects expression, patents protect functional inventions for 20 years. Software patents have proven deeply problematic: vague, overbroad patents on abstract ideas—like "one-click purchasing" or "swipe to unlock"—have enabled patent trolls to extract billions in licensing fees from productive companies without creating any technology themselves.
 
 In summary, Chapter 4 reveals that intellectual property law is not an end in itself but a policy instrument—one that must constantly be recalibrated to balance the rights of creators against the needs of the public. In the digital age, that recalibration is urgently overdue. Thank you.`,
+    notes: [
+      {
+        heading: "Intellectual Property Basics",
+        points: [
+          "Intellectual Property (IP): legal rights protecting creations of the mind. Four main types: copyright, patents, trademarks, and trade secrets.",
+          "Copyright: protects original creative expression (books, music, films, software, code). Arises automatically upon creation. U.S. duration: life of author + 70 years.",
+          "Patents: protect functional inventions and processes for 20 years. Requires novelty, non-obviousness, and utility. Inventor must disclose the invention publicly in exchange for the monopoly.",
+          "Trademarks: protect brand identifiers (names, logos, slogans) that distinguish goods/services. Can last indefinitely as long as the mark is used and renewed.",
+          "Trade Secrets: confidential business information (formulas, algorithms, processes) protected by keeping them secret. No fixed term—protection lasts as long as secrecy is maintained. (Example: Coca-Cola recipe, Google's search algorithm.)"
+        ]
+      },
+      {
+        heading: "Copyright, Fair Use & Digital Copying",
+        points: [
+          "Copyright gives creators exclusive rights to reproduce, distribute, perform, display, and make derivative works. Others must seek permission or a license.",
+          "Digital copying crisis: unlike analog copying, digital copying is perfect and free. A lossless copy of any song, movie, or book can be made and distributed globally at virtually zero cost.",
+          "Piracy: unauthorized reproduction or distribution of copyrighted content. Costs the entertainment and software industries billions annually, though measuring exact harm is contested.",
+          "Fair Use (17 U.S.C. § 107): allows limited use without permission. Four-factor test: (1) purpose and character of use (commercial vs. educational, transformative?), (2) nature of the original, (3) amount used, (4) market effect.",
+          "Fair use examples: quoting a book in a review; showing a film clip in a classroom; parodying a song (2 Live Crew v. Acuff-Rose); sampling in a transformative artistic context.",
+          "Not fair use: uploading a full movie; photocopying an entire textbook; reselling a cracked software copy."
+        ]
+      },
+      {
+        heading: "Landmark Cases",
+        points: [
+          "Sony Corp. v. Universal City Studios (1984) — 'Betamax Case': VCRs were legal because they had substantial non-infringing uses (time-shifting for personal viewing). Established that technology enabling infringement is not automatically illegal.",
+          "A&M Records v. Napster (2001): Napster shut down. Court found it had actual knowledge of specific infringing files and the ability to block them, but did not. Contributory and vicarious infringement.",
+          "MGM Studios v. Grokster (2005): Supreme Court unanimously held that distributors who actively induce copyright infringement can be held liable, even if the technology has non-infringing uses. Distinguished from Betamax by active promotion of infringement.",
+          "Google LLC v. Oracle America (2021): Supreme Court held that Google's use of Java APIs in Android was fair use—a major victory for software interoperability and competitive development.",
+          "Authors Guild v. Google (Google Books): Google's scanning of millions of books for search index held to be transformative fair use."
+        ]
+      },
+      {
+        heading: "DMCA (Digital Millennium Copyright Act, 1998)",
+        points: [
+          "Anti-circumvention provisions (§ 1201): makes it illegal to circumvent technological protection measures (DRM) that control access to copyrighted works—even for otherwise lawful purposes.",
+          "Consequence: illegal to rip a DVD you own for personal backup; illegal to unlock a phone (until Congress created an exemption); security researchers cannot legally expose DRM vulnerabilities without risk.",
+          "Safe Harbor (§ 512): online service providers are not liable for user-uploaded infringing content if they: (a) don't have knowledge; (b) don't financially benefit; (c) expeditiously remove upon valid 'takedown notice'.",
+          "Takedown abuse: DMCA takedowns are often misused to suppress legitimate speech—critics, commentators, competitors. Counter-notice process exists but is burdensome.",
+          "DMCA is widely criticized by librarians, educators, security researchers, and civil liberties groups as over-broad and chilling to lawful activities."
+        ]
+      },
+      {
+        heading: "Free & Open Source Software",
+        points: [
+          "Free Software (FSF/GNU): Richard Stallman founded the Free Software Foundation in 1985. 'Free' means freedom, not price. Four freedoms: (0) run the program, (1) study/modify source, (2) distribute copies, (3) distribute modified versions.",
+          "GNU GPL (General Public License): 'copyleft' license—any derivative work must be distributed under GPL terms. Uses copyright to enforce freedom. Prevents proprietary capture of free software.",
+          "Open Source Software (OSI): similar philosophy, more business-friendly framing. Includes permissive licenses (MIT, Apache, BSD) that allow commercial use without copyleft requirements.",
+          "Key projects: Linux (operating system kernel), Apache (web server), Firefox (browser), Python (language), Git (version control), Android (mobile OS). These power most of the internet.",
+          "Business models: Red Hat (support/services), Google (uses Linux internally, contributes to open source), cloud providers (AWS, Azure run on open-source stacks).",
+          "Linux kernel: started by Linus Torvalds in 1991 as a hobby project; now maintained by thousands of contributors worldwide; runs on 97% of the world's top 500 supercomputers."
+        ]
+      },
+      {
+        heading: "Software Patents",
+        points: [
+          "Unlike copyright (which protects expression), patents protect functional ideas and algorithms. Software patents have been controversial since the 1990s.",
+          "Alice Corp. v. CLS Bank (2014): Supreme Court significantly limited software patents, holding that abstract ideas implemented on a computer are not patentable without significantly more.",
+          "Patent trolls (Non-Practicing Entities / NPEs): companies that acquire broad patents not to build products, but to sue operating companies for licensing fees. Estimated to cost the economy billions annually in settlement payments and legal costs.",
+          "Arguments for software patents: incentivize R&D investment; allow small inventors to protect against copying by large companies.",
+          "Arguments against: software is already protected by copyright; patents on abstract algorithms block follow-on innovation; troll litigation diverts resources from productive development.",
+          "International differences: the European Patent Convention explicitly excludes 'programs for computers' from patentability 'as such'—though in practice software-implemented inventions are sometimes granted."
+        ]
+      },
+      {
+        heading: "Key Terms — Chapter 4",
+        points: [
+          "Copyright — Protects creative expression; automatic; life + 70 years.",
+          "Patent — Protects inventions; requires application; 20 years.",
+          "Fair Use — Limited use of copyrighted work without permission; four-factor test.",
+          "DMCA — Anti-circumvention of DRM; safe harbor for platforms.",
+          "DRM — Digital Rights Management; technical copy protection.",
+          "Copyleft — License requiring derivative works to stay open-source (GPL).",
+          "Open Source — Software with publicly available source code.",
+          "Patent Troll — Entity that sues over patents without practicing the invention.",
+          "Betamax Doctrine — Tech is legal if it has substantial non-infringing uses."
+        ]
+      }
+    ],
     topics: [
       {
         id: "4.1",
@@ -704,6 +982,80 @@ The chapter then addresses why digital systems are so vulnerable. Software compl
 Legal responses include the Computer Fraud and Abuse Act in the United States, though it is criticized for overbreadth. The case of Aaron Swartz—a brilliant activist prosecuted under the CFAA for downloading academic articles—highlighted how disproportionate the law's penalties can be.
 
 In summary, Chapter 5 shows that cybersecurity is not merely a technical problem; it is a social, economic, legal, and geopolitical challenge. Solving it requires not just better code, but better laws, better incentive structures, and better international cooperation. Thank you.`,
+    notes: [
+      {
+        heading: "Evolution of Hacking",
+        points: [
+          "Original meaning: 'hacker' described a skilled, curious programmer who delighted in creative problem-solving and pushing systems beyond their intended limits. Positive connotation in university computing culture of the 1960s–70s.",
+          "White-hat hackers: security researchers who find and responsibly disclose vulnerabilities ('ethical hacking'). Essential to the security ecosystem.",
+          "Black-hat hackers: exploit vulnerabilities for financial gain, espionage, disruption, or notoriety. Operate in a sophisticated criminal underground.",
+          "Grey-hat hackers: somewhere between—may break into systems without permission but report vulnerabilities rather than exploit them. Legally ambiguous.",
+          "WarGames (1983 film): dramatized hacker breaking into military computer, nearly triggering nuclear war. Directly prompted the U.S. Computer Fraud and Abuse Act (1986).",
+          "Modern cybercrime is organized, professionalized, and global—criminal organizations operate with HR, customer support, and affiliate programs."
+        ]
+      },
+      {
+        heading: "Types of Cybercrime",
+        points: [
+          "Identity theft: unauthorized use of another person's personal or financial information. Enabled by data breaches, phishing, and dark-web marketplaces for stolen credentials.",
+          "Phishing: deceptive emails or websites that trick users into revealing credentials, financial data, or installing malware. Spear phishing targets specific individuals with personalized content.",
+          "Ransomware: malware that encrypts victim's files and demands payment (usually cryptocurrency) for decryption key. Targets hospitals, schools, municipalities, and critical infrastructure. Colonial Pipeline (2021): $4.4M ransom paid; fuel shortages across U.S. East Coast.",
+          "Malware: malicious software umbrella—viruses (attach to files), worms (self-replicating across networks), trojans (disguised as legitimate software), spyware, adware, rootkits.",
+          "Botnets: networks of infected computers ('zombies') controlled remotely to conduct DDoS attacks, send spam, or mine cryptocurrency.",
+          "DDoS (Distributed Denial of Service): overwhelming a server with traffic from thousands of sources simultaneously, rendering a service unavailable.",
+          "Data breaches: unauthorized access to sensitive databases. Major examples: Yahoo (3 billion accounts), Equifax (147M records), Marriott (500M guests)."
+        ]
+      },
+      {
+        heading: "Hacktivism & Nation-State Attacks",
+        points: [
+          "Hacktivism: using hacking techniques for political or social activism. Groups like Anonymous have targeted governments accused of censorship, corporations engaging in harm, and organizations they oppose.",
+          "Ethical debate: is hacktivism digital civil disobedience (legitimate if targeting genuine injustice)? Or vigilante justice that undermines rule of law regardless of target?",
+          "Stuxnet (c. 2010): sophisticated worm attributed to U.S. and Israel that physically destroyed Iranian nuclear centrifuges by sending malicious commands to industrial control systems—first confirmed cyberweapon causing physical destruction.",
+          "Russian election interference (2016): combination of email phishing (hacking Democratic Party servers), social media disinformation campaigns (Internet Research Agency), and cyber espionage. Demonstrated that cyberattacks can be used as geopolitical instruments.",
+          "Chinese IP theft: systematic state-sponsored cyber espionage targeting U.S. defense contractors, research universities, and corporations to steal trade secrets and military technology.",
+          "No clear international law governs cyberwarfare. Tallinn Manual: NATO-commissioned scholarly analysis applying international law to cyber conflicts—not legally binding."
+        ]
+      },
+      {
+        heading: "Why Systems Are Vulnerable",
+        points: [
+          "Software complexity: modern operating systems contain tens of millions of lines of code. Every line is a potential vulnerability. Complexity is the enemy of security.",
+          "Monoculture risk: when billions of devices run the same software (Windows, Android), a single vulnerability can be exploited at global scale instantly.",
+          "Human factors: 95% of cybersecurity breaches involve human error—weak passwords, falling for phishing, misconfigured systems. Technology alone cannot solve a people problem.",
+          "Economic incentives misaligned: software vendors face little legal liability for insecure products. Security costs are immediate; breach costs may fall on others (users, insurers, government).",
+          "Legacy systems: critical infrastructure (power grids, hospitals) often runs decades-old software that cannot be easily updated or patched.",
+          "Zero-day vulnerabilities: flaws unknown to the vendor and for which no patch exists. Highly valuable on black markets and to intelligence agencies."
+        ]
+      },
+      {
+        heading: "Security Tools & Legal Frameworks",
+        points: [
+          "Defense in depth: multiple overlapping security controls so that failure of one layer does not compromise the whole system.",
+          "Encryption: scrambles data so it is readable only with the correct key. Essential for protecting data in transit and at rest.",
+          "Multi-factor authentication (MFA): requires two or more verification factors (password + phone code). Dramatically reduces account takeover risk.",
+          "Penetration testing ('pen testing'): authorized simulation of attacks to find vulnerabilities before malicious actors do.",
+          "Computer Fraud and Abuse Act (CFAA, 1986, amended multiple times): primary U.S. federal computer crime statute. Criminalizes unauthorized access to computers. Criticized as overly broad—'unauthorized access' not precisely defined.",
+          "Vulnerability disclosure debate: should researchers be required to notify vendors privately before going public ('responsible disclosure')? Or should immediate public disclosure create pressure to patch quickly?",
+          "Cyber Insurance: growing market where organizations pay premiums for coverage against ransomware and breach costs. Critics argue it incentivizes ransom payments."
+        ]
+      },
+      {
+        heading: "Key Terms — Chapter 5",
+        points: [
+          "Phishing — Deceptive emails/sites to steal credentials.",
+          "Ransomware — Malware encrypting files for ransom.",
+          "Malware — Malicious software (virus, worm, trojan, spyware).",
+          "DDoS — Distributed denial-of-service attack.",
+          "Botnet — Network of compromised computers under attacker control.",
+          "Hacktivism — Hacking for political/activist purposes.",
+          "Stuxnet — First cyberweapon causing physical destruction.",
+          "Zero-Day — Unknown vulnerability with no patch available.",
+          "CFAA — U.S. Computer Fraud and Abuse Act (1986).",
+          "Multi-Factor Authentication — Security requiring 2+ verification factors."
+        ]
+      }
+    ],
     topics: [
       {
         id: "5.1",
@@ -840,6 +1192,76 @@ The gig economy—companies like Uber, Lyft, DoorDash, and Fiverr that match ind
 Employee monitoring has intensified with digital technology. Employers can log every keystroke, track website visits, measure typing speed, monitor email content, use GPS to track delivery drivers, and even use AI to analyze facial expressions on video calls. There are legitimate business interests here—protecting confidential information, ensuring productivity, maintaining compliance. But pervasive monitoring erodes trust, increases stress, and may be counterproductive: research consistently shows that intrinsically motivated workers outperform those working under surveillance.
 
 In summary, Chapter 6 demonstrates that computing technology does not simply change what we do for work—it changes the fundamental structure of economic life: who employs whom, on what terms, in what places, with what surveillance. These changes demand serious policy responses around labor law, safety nets, education, and infrastructure. Thank you.`,
+    notes: [
+      {
+        heading: "Technology & Job Displacement",
+        points: [
+          "Automation has always displaced some jobs while creating others. The industrial revolution moved workers from farms to factories. The digital revolution is moving workers from routine cognitive tasks to... something not yet fully defined.",
+          "Routine vs. non-routine tasks: automation most readily replaces routine, rule-based work (data entry, basic customer service, assembly line tasks). Non-routine creative, social, and complex judgment tasks are harder to automate.",
+          "At-risk occupations: truck drivers (autonomous vehicles), bank tellers (ATMs/apps), travel agents (booking websites), radiologists (AI image analysis), paralegals (legal research AI).",
+          "ATM paradox: ATMs were expected to eliminate bank teller jobs. Instead, teller employment rose because ATMs reduced the cost of running a branch, enabling more branches to open. Automation effects are often counter-intuitive.",
+          "AI and professional work: large language models (GPT-4, etc.) can write code, draft legal documents, summarize medical literature, and generate marketing copy—putting pressure on knowledge workers previously considered automation-immune.",
+          "Historical optimism vs. current concern: most economists historically argued technology creates more jobs than it destroys. This consensus is increasingly questioned in the AI era."
+        ]
+      },
+      {
+        heading: "Telecommuting & Remote Work",
+        points: [
+          "Telecommuting: working from home or remote locations using digital communication tools. Massively accelerated by COVID-19 pandemic (2020–).",
+          "Benefits: eliminates commute time; expands talent pool geographically; reduces office costs; improves work-life balance for many.",
+          "Challenges: isolation and loneliness; difficulty separating work from personal life ('always on'); inequitable—only works for knowledge workers, not service or manufacturing workers; requires reliable internet access.",
+          "Digital divide: remote work requires broadband internet, which remains unavailable or unaffordable in many rural and low-income areas.",
+          "Employer monitoring of remote workers: productivity tracking software ('bossware') monitors keystrokes, screenshots, mouse movement, and even facial expressions. Raises serious privacy and dignity concerns.",
+          "Geographic effects: remote work has enabled workers to leave expensive cities, affecting urban economies and housing markets in both cities and destination towns."
+        ]
+      },
+      {
+        heading: "The Gig Economy",
+        points: [
+          "Gig economy: work arranged through digital platforms (Uber, Lyft, DoorDash, Fiverr, TaskRabbit, Upwork) on a per-task or per-project basis rather than traditional employment.",
+          "Platform workers are typically classified as independent contractors, not employees. This means: no minimum wage guarantee, no overtime, no employer-provided health insurance, no unemployment insurance, no workers' compensation.",
+          "Proposition 22 (California, 2020): gig companies spent $200M+ to pass a ballot measure classifying their drivers as contractors rather than employees after AB5 required employee status.",
+          "Worker perspective: flexibility is real but so is income volatility, lack of safety net, and algorithmic control over working conditions, pay rates, and deactivation.",
+          "Algorithmic management: gig workers are managed not by human supervisors but by opaque algorithms that assign tasks, set pay, evaluate performance, and can 'fire' workers (deactivate accounts) without human review or appeal.",
+          "Precarity: gig work provides income but rarely a stable livelihood. Workers bear business risks that employers traditionally absorbed."
+        ]
+      },
+      {
+        heading: "Workplace Monitoring & Privacy",
+        points: [
+          "Employers have broad legal rights in the U.S. to monitor company-owned equipment and networks. Employees have limited privacy expectations at work.",
+          "Common monitoring: email monitoring, web browsing logs, keystroke logging, GPS tracking of company vehicles, phone call recording (with notice), video surveillance of common areas.",
+          "Excessive monitoring ('bossware'): remote-work productivity tools that take screenshots every few minutes, track mouse movement, log application usage, or use AI facial analysis to detect 'engagement' raise serious dignity concerns.",
+          "Electronic monitoring and workers: studies suggest heavy surveillance reduces morale, creativity, and trust—counterproductive even from a pure productivity standpoint.",
+          "Social media policies: employers have attempted to discipline or fire employees for social media posts. Courts and NLRB have found some such policies violate workers' rights to concerted activity.",
+          "Drug testing: courts have generally upheld employer drug testing as legal, subject to procedural requirements."
+        ]
+      },
+      {
+        heading: "Globalization & Offshore Outsourcing",
+        points: [
+          "Globalization: digital communication has made it economically viable to perform knowledge work anywhere in the world. Software development, customer service, accounting, and radiology reading are routinely performed overseas.",
+          "Offshore outsourcing: contracting work to companies in other countries where labor is less expensive. Major destinations: India, Philippines, Eastern Europe, Mexico.",
+          "Benefits: lower costs for companies; creates employment and income in developing countries; transfers skills and technology.",
+          "Concerns: job losses in home country; 'race to the bottom' on wages and labor standards; exploitation of workers in countries with fewer labor protections.",
+          "H-1B visas: U.S. visa program allowing companies to bring in high-skill foreign workers. Criticized for driving down wages and displacing American workers; defended as essential for filling genuine talent shortages.",
+          "Technology as equalizer: remote work and digital platforms have also enabled individuals in developing countries to sell their skills globally without physical migration."
+        ]
+      },
+      {
+        heading: "Key Terms — Chapter 6",
+        points: [
+          "Automation — Use of technology to perform tasks previously done by humans.",
+          "Gig Economy — Work arranged through digital platforms on a per-task basis.",
+          "Telecommuting — Working remotely using digital communication tools.",
+          "Independent Contractor — Worker classified outside employment law protections.",
+          "Algorithmic Management — Automated systems controlling work assignment, pay, evaluation.",
+          "Offshore Outsourcing — Contracting work to companies in lower-cost countries.",
+          "Digital Divide — Gap between those with access to technology and those without.",
+          "H-1B Visa — U.S. program for high-skill foreign workers."
+        ]
+      }
+    ],
     topics: [
       {
         id: "6.1",
@@ -935,6 +1357,78 @@ The digital divide refers to the gap between those with meaningful access to com
 Device and data control presents the final set of issues. Do you own the device you purchased? In many respects, no. Software licenses typically grant you a non-transferable license to use a program, not ownership. Apple's App Store requires all iOS software to pass Apple's approval, giving one company veto power over what software a billion people can run. "Right to repair" legislation addresses the related question of whether consumers can fix their own devices or have them repaired by independent shops, or whether manufacturers can use software locks and warranty clauses to force consumers back to manufacturer-authorized services.
 
 In summary, Chapter 7 challenges us to be active, critical evaluators of technology rather than passive consumers. It asks: who controls the algorithms that shape our information environment? Who has access to the tools that define modern participation? And who actually owns the devices and data we depend on? These questions are not optional—they are essential to democratic self-governance in a digital age. Thank you.`,
+    notes: [
+      {
+        heading: "Perspectives on Technology",
+        points: [
+          "Neo-Luddism: skeptical or critical view of technology's effects on society. Named after the Luddites—early 19th-century English textile workers who destroyed machinery threatening their livelihoods. Modern neo-Luddites critique automation, surveillance, and attention economy.",
+          "Techno-utopianism: belief that technology inevitably improves human life and that problems should be solved through more technology. Silicon Valley culture is often characterized this way.",
+          "Neither extreme is adequate: technology is not inherently progressive or inherently destructive. Its effects depend on design choices, governance structures, and who controls it.",
+          "Critical technology studies: examines how technology embeds and perpetuates social values, power structures, and biases—often invisibly.",
+          "Collingridge dilemma: when a technology is new, its effects are uncertain and can be shaped; but once widely adopted, it becomes very difficult to change even if harmful effects become clear."
+        ]
+      },
+      {
+        heading: "The Digital Divide",
+        points: [
+          "Digital divide: the gap between those who have meaningful access to digital technology and those who do not.",
+          "Dimensions: access divide (hardware, internet connection), skills divide (ability to use technology effectively), and quality divide (high-speed vs. slow connections).",
+          "Global divide: broadband internet penetration remains below 20% in many low-income countries. Mobile internet partially bridges this gap but provides lower capability.",
+          "Domestic divide: rural communities in the U.S. often lack access to broadband internet. Low-income households may share devices or rely on mobile-only access.",
+          "Consequences: those without digital access are excluded from remote work, online education, telehealth, government services, and economic opportunities increasingly available only online.",
+          "Policy responses: FCC's E-Rate program subsidizes school internet; Federal broadband programs invest in rural infrastructure; state-level digital equity plans.",
+          "Access is necessary but not sufficient: digital literacy education is equally important—having a device does not automatically confer the skills to use it productively."
+        ]
+      },
+      {
+        heading: "Algorithms, AI & Bias",
+        points: [
+          "Algorithms increasingly make or inform high-stakes decisions: who gets a loan, who is shown a job posting, who is flagged as a flight risk in criminal sentencing, who sees political news.",
+          "Algorithmic bias: when automated systems produce systematically unfair outcomes for certain groups, often because they were trained on historically biased data.",
+          "COMPAS recidivism algorithm: risk-assessment tool used in U.S. courts to predict likelihood of re-offending. Found by ProPublica (2016) to be nearly twice as likely to falsely flag Black defendants as high-risk compared to white defendants.",
+          "Facial recognition: studies (MIT Media Lab's Gender Shades project) found error rates for darker-skinned women up to 34% higher than for lighter-skinned men, in systems from major vendors.",
+          "Filter bubbles: algorithmic personalization (social media, search) shows users content matching their existing views, limiting exposure to diverse perspectives and potentially reinforcing polarization.",
+          "Explainability: many powerful AI systems (deep neural networks) are 'black boxes'—their reasoning cannot be easily explained, even by their designers. This creates accountability problems in high-stakes settings.",
+          "Auditing algorithms: some advocates argue that AI systems used in consequential decisions (hiring, lending, criminal justice) should be subject to mandatory third-party audits."
+        ]
+      },
+      {
+        heading: "Ownership & Control of Technology",
+        points: [
+          "Network effects: platforms become more valuable as more people use them (Facebook, eBay, WhatsApp). This dynamic creates winner-take-all markets with enormous concentration of power.",
+          "Data as a competitive moat: companies with vast user datasets can train AI models competitors cannot match, creating self-reinforcing advantages.",
+          "Antitrust in tech: U.S. and EU regulators have brought major antitrust cases against Google (search/advertising dominance), Apple (App Store), Amazon (marketplace), and Meta (acquisitions of Instagram/WhatsApp). Traditional antitrust frameworks were designed for industrial-era markets.",
+          "Right to repair: manufacturers increasingly restrict users from repairing their own devices (DRM on parts, voided warranties, proprietary diagnostic tools). Advocates argue this harms consumers, farmers, and sustainability.",
+          "Attention economy: social media platforms compete for user attention as a scarce resource. Design features (infinite scroll, notifications, likes) are engineered to maximize engagement—often at the expense of user wellbeing.",
+          "Who owns the data? Platforms generally claim ownership of user-generated data. Emerging 'data rights' movements argue users should own, control, and potentially monetize their own data."
+        ]
+      },
+      {
+        heading: "Evaluating Technology Trade-offs",
+        points: [
+          "Cost-benefit analysis: systematically identify and quantify benefits and harms across all affected parties. Beware of distributing benefits to some while concentrating harms on others.",
+          "Precautionary principle: when an action raises threats of harm, precautionary measures should be taken even if some cause-and-effect relationships are not fully established scientifically. Widely used in EU technology regulation.",
+          "Technology assessment: formal processes to anticipate social, economic, and environmental impacts of technologies before deployment. U.S. Office of Technology Assessment (OTA) was dissolved in 1995—widely lamented.",
+          "Democratic participation in technology governance: who decides which technologies are developed and deployed? Markets? Governments? Expert panels? Civil society? The answer shapes who bears the costs and who reaps the benefits.",
+          "Value-sensitive design: incorporating ethical values—privacy, fairness, autonomy—into the design process from the beginning, not as an afterthought.",
+          "Regulation and innovation balance: overregulation can stifle beneficial innovation; underregulation allows harmful technologies to proliferate. Finding the right balance is a perpetual policy challenge."
+        ]
+      },
+      {
+        heading: "Key Terms — Chapter 7",
+        points: [
+          "Digital Divide — Gap in access to and ability to use digital technology.",
+          "Algorithmic Bias — Systematic unfairness in automated decision systems.",
+          "Filter Bubble — Algorithmic personalization limiting exposure to diverse views.",
+          "COMPAS — Recidivism risk-assessment algorithm criticized for racial bias.",
+          "Network Effects — Platforms become more valuable as more users join.",
+          "Attention Economy — Competing for user attention as a scarce resource.",
+          "Precautionary Principle — Take protective action even with scientific uncertainty.",
+          "Right to Repair — Users' ability to fix their own devices.",
+          "Value-Sensitive Design — Embedding ethical values in design from the start."
+        ]
+      }
+    ],
     topics: [
       {
         id: "7.1",
@@ -1035,6 +1529,78 @@ Building reliable systems requires multiple overlapping strategies. Testing—un
 The chapter concludes by examining our growing dependence on computing and the concept of automation complacency: when humans rely so heavily on automated systems that they lose the situational awareness and skill to take over when those systems fail. Aviation has grappled with this for decades; self-driving vehicles are poised to introduce the same challenge to ground transportation.
 
 In summary, Chapter 8 is a call for humility. Software is not magic—it is written by fallible humans under time and budget pressure. As we embed software into medical devices, power grids, aircraft, and vehicles, the ethical obligation to build it reliably is not merely professional—it is a matter of life and death. Thank you.`,
+    notes: [
+      {
+        heading: "Categories of Software Problems",
+        points: [
+          "Software bug: a flaw in code that causes a program to produce incorrect or unexpected results. Can range from cosmetic (wrong color on screen) to catastrophic (system crash, data loss, physical harm).",
+          "Software error: the human action or decision that introduces a bug (e.g., misunderstanding a requirement, making a coding mistake).",
+          "Software failure: when a system deviates from expected behavior in operation. A failure is the observable consequence of a bug or error.",
+          "Software fault: the static defect in the software—the bug itself, as it exists in the code.",
+          "Distinction matters for accountability: understanding whether a failure resulted from a coding error, a design error, a specification error, or a management decision determines where responsibility lies.",
+          "Off-by-one errors, race conditions, integer overflows, null pointer dereferences: common categories of programming bugs with potentially serious consequences."
+        ]
+      },
+      {
+        heading: "Famous Case Studies",
+        points: [
+          "Therac-25 (1985–1987): radiation therapy machine. Race condition in software (caused by rapid operator input) allowed the machine to administer massive radiation doses—30–100x intended. At least 6 patients seriously injured, 3 died. No hardware safety interlocks. Landmark case in software safety ethics.",
+          "Ariane 5 Flight 501 (1996): European Space Agency rocket. 64-bit floating-point number converted to 16-bit integer, causing overflow. Rocket self-destructed 37 seconds after launch. $500M loss. The reused code was correct for Ariane 4's different flight profile—wrong in new context.",
+          "Mars Climate Orbiter (1999): NASA spacecraft lost. Lockheed Martin team sent thruster force data in pound-force seconds; NASA team expected newton-seconds. Unit mismatch destroyed a $327M mission.",
+          "Northeast Blackout (2003): software bug in an alarm system at a utility in Ohio failed to alert operators to overloaded power lines. Cascading failures blacked out the northeastern U.S. and Canada—55 million people, $6B in losses.",
+          "Boeing 737 MAX (2018–2019): MCAS software system activated erroneously due to faulty sensor data, repeatedly pushing the nose down. 346 people died in two crashes. Sensor redundancy was insufficient; pilots were not trained on MCAS."
+        ]
+      },
+      {
+        heading: "Why Software Fails",
+        points: [
+          "Complexity: modern software systems are extraordinarily complex—millions of lines of code, thousands of interacting components, operating in unpredictable environments.",
+          "Specification errors: the software does exactly what it was told to do, but the requirements were wrong or incomplete. 'Building the wrong thing correctly.'",
+          "Time and budget pressure: managers push for faster delivery. Testing is shortened. Technical debt accumulates. Known bugs are shipped because fixing them would delay the product.",
+          "Inadequate testing: comprehensive testing is expensive and time-consuming. Achieving 100% code coverage does not catch all logical errors. Some failure modes only manifest under rare real-world conditions.",
+          "Integration failures: components that work correctly in isolation can fail when combined—especially when developed by different teams or organizations with different assumptions.",
+          "Maintenance and legacy code: most bugs occur when modifying existing code. Changing one part of a complex system can break something elsewhere.",
+          "Human factors: operators may use systems in ways designers did not anticipate. User interfaces that are confusing or error-prone contribute to incidents."
+        ]
+      },
+      {
+        heading: "Risk Assessment & Safety-Critical Systems",
+        points: [
+          "Risk = Probability × Magnitude. Ethical obligation to identify, assess, and mitigate risks before deployment, especially in safety-critical systems.",
+          "Safety-critical systems: systems where failure can result in death, serious injury, or major economic loss. Includes medical devices, aviation, nuclear power, transportation control, financial systems.",
+          "Fault tolerance: designing systems to continue functioning (in a degraded mode) even when components fail. Redundancy, failsafes, and graceful degradation.",
+          "Defense in depth: multiple independent layers of protection so no single failure causes catastrophic outcome. Applied in aviation (checklists + crew + automation + maintenance) and nuclear safety (containment + control rods + cooling).",
+          "Risk homeostasis: when safety features are added, users sometimes behave more recklessly (e.g., ABS brakes leading drivers to follow more closely). Designers must account for behavioral responses to safety features.",
+          "Acceptable risk: no system is perfectly safe. Society must make difficult judgments about what level of risk is acceptable in exchange for what level of benefit."
+        ]
+      },
+      {
+        heading: "Professional Responsibility & Liability",
+        points: [
+          "Strict liability: manufacturers can be held liable for defective products even without negligence. Increasingly proposed for software, but not yet widely adopted.",
+          "Negligence: failure to exercise reasonable care. Software developers who ignore known vulnerabilities or skip required testing may be found negligent.",
+          "Who is responsible? Developer, employer, project manager, tester, standards body, regulator? Complex chain of responsibility in large systems.",
+          "Whistleblowing obligation: engineers who discover serious safety risks have an ethical obligation to report them, even when organizations pressure them to stay silent.",
+          "Professional competence: engineers should not undertake work beyond their competence. When in doubt about safety-critical issues, consult experts.",
+          "Post-market surveillance: manufacturers of medical devices and other safety-critical systems are required to monitor products after deployment and report adverse events to regulators.",
+          "Software engineering standards: IEC 62304 (medical device software), DO-178C (aviation software), ISO 26262 (automotive software). Establish rigorous development and verification requirements."
+        ]
+      },
+      {
+        heading: "Key Terms — Chapter 8",
+        points: [
+          "Software Bug — A flaw in code causing incorrect behavior.",
+          "Software Failure — Observable deviation from expected system behavior.",
+          "Therac-25 — Radiation machine that killed patients due to software race condition.",
+          "Race Condition — Bug where behavior depends on sequence/timing of events.",
+          "Fault Tolerance — Ability to continue functioning when components fail.",
+          "Safety-Critical System — System where failure risks death or major harm.",
+          "Risk Assessment — Evaluating probability and magnitude of potential failures.",
+          "Negligence — Failure to exercise reasonable care.",
+          "Technical Debt — Cost of shortcuts taken during development that must be repaid later."
+        ]
+      }
+    ],
     topics: [
       {
         id: "8.1",
@@ -1172,6 +1738,87 @@ Consider the bias scenario: you are a data scientist building a hiring algorithm
 The chapter also examines the tension between loyalty to an employer and loyalty to the public. Courts have generally held that at-will employees can be fired for almost any reason, which creates enormous pressure on individual engineers to keep quiet about problems. Legal whistleblower protections exist but are inconsistently enforced. Professional solidarity—the willingness of computing professionals to support colleagues who speak up—is an important cultural counterweight.
 
 In conclusion, Chapter 9—and the entire book—asks computing professionals to see themselves not merely as skilled technicians executing specifications, but as moral agents with obligations to the users, the public, and society. The systems we build are not neutral; they encode values and produce consequences. Accepting responsibility for those consequences is what it means to be a professional. Thank you.`,
+    notes: [
+      {
+        heading: "What is a Profession?",
+        points: [
+          "A profession is distinguished from a trade by: specialized knowledge requiring extensive education; a degree of autonomy in practice; self-regulation through professional bodies; and a primary obligation to public welfare, not just the client or employer.",
+          "Medicine, law, engineering, and accounting are classic professions—each with licensing requirements, codes of ethics, and disciplinary mechanisms.",
+          "Is software engineering a profession? Debate continues. Most software developers do not require licenses. However, ACM and IEEE have established professional codes and certifications. Some jurisdictions license 'professional engineers' for safety-critical software.",
+          "Professional status implies professional responsibility: if you hold yourself out as having specialized expertise, others rely on that expertise, and you bear heightened obligations to exercise it carefully.",
+          "Unlike a doctor who may treat one patient at a time, a software engineer's decisions may affect millions of people simultaneously—raising the stakes for ethical practice."
+        ]
+      },
+      {
+        heading: "Codes of Ethics",
+        points: [
+          "ACM Code of Ethics (2018): eight general principles: contribute to society and human well-being; avoid harm; be honest and trustworthy; be fair and non-discriminatory; respect privacy; honor confidentiality; strive for excellence; and honor commitments.",
+          "ACM/IEEE Software Engineering Code of Ethics: eight principles centered on PUBLIC, CLIENT, PRODUCT, JUDGMENT, MANAGEMENT, PROFESSION, COLLEAGUES, and SELF. Most important principle: 'Software engineers shall act consistently with the public interest.'",
+          "Limitations of codes: voluntary; not legally enforceable for most engineers; may be vague on specific dilemmas; company pressure can make following them risky.",
+          "Value of codes: articulate professional identity; provide a framework for reasoning; give professionals language to resist unethical orders; signal trustworthiness to the public.",
+          "Codes are not algorithms: they require judgment in application. The same principle ('avoid harm') may pull in different directions in a complex case."
+        ]
+      },
+      {
+        heading: "Whistleblowing",
+        points: [
+          "Whistleblowing: disclosure of organizational wrongdoing to parties who can act on it—an internal supervisor, a regulator, or the public.",
+          "Internal whistleblowing: report concerns through internal channels first. Usually the appropriate first step; preserves relationships and may resolve the issue without public exposure.",
+          "External whistleblowing: go to regulators, media, or law enforcement when internal channels are exhausted or complicit in the wrongdoing. Higher personal risk; ethically required when serious harm is at stake.",
+          "Legal protections: various statutes protect whistleblowers in specific contexts—Sarbanes-Oxley (financial fraud), Dodd-Frank (securities violations), False Claims Act (government contractor fraud). Protection is inconsistent and often inadequate.",
+          "Costs: whistleblowers frequently face retaliation—termination, blacklisting, legal action, personal stress, financial hardship. 'The whistleblower is rarely the winner.'",
+          "Ethical justification: codes of ethics generally support whistleblowing when serious harm to the public is at stake and internal remedies have failed.",
+          "High-profile cases: Roger Boisjoly warned NASA management the night before the Challenger launch that O-ring seals would fail in cold temperatures—was overruled. Frances Haugen disclosed Facebook's internal research on Instagram's harm to teen girls."
+        ]
+      },
+      {
+        heading: "Liability & Legal Responsibility",
+        points: [
+          "Product liability: manufacturers are responsible for harms caused by defective products. Three theories: negligence (failure to exercise reasonable care), strict liability (liable even without negligence for defective products), and breach of warranty.",
+          "Software and liability: courts have been reluctant to apply strict product liability to software, often treating it as a service or licensed information rather than a product.",
+          "Shrink-wrap and click-wrap licenses: software EULAs (End User License Agreements) typically disclaim all warranties and limit liability. Courts have upheld many of these provisions.",
+          "Negligence standards for software: expected to follow accepted software engineering practices. Failing to patch known vulnerabilities, skipping required testing, or ignoring security standards can constitute negligence.",
+          "Trade secret and NDA obligations: employees have duties not to disclose employer confidential information. This can conflict with obligations to report wrongdoing.",
+          "Conflict of interest: obligation to employer vs. obligation to public safety. Codes of ethics place public safety above employer loyalty for licensed professionals."
+        ]
+      },
+      {
+        heading: "Conflicts Between Employer & Public Interest",
+        points: [
+          "The central ethical tension for computing professionals: instructions from employers vs. obligations to users and the public.",
+          "Accepting a job does not mean surrendering moral agency. Employees are still responsible for the consequences of their work.",
+          "Bright line violations: some actions are unambiguously unethical and should be refused regardless of employer pressure—building systems designed to harm, deceiving users about data collection, creating discriminatory algorithms.",
+          "Gray areas: building surveillance tools that could be misused; optimizing engagement algorithms that may harm mental health; participating in a project with dual-use potential.",
+          "Professional judgment: engineers must maintain independent professional judgment rather than simply executing specifications. 'Just following orders' is not an ethical defense.",
+          "Diversity in tech teams: diverse teams are more likely to identify potential harms to underrepresented groups—making diversity an ethical as well as business imperative."
+        ]
+      },
+      {
+        heading: "Global Ethical Dimensions",
+        points: [
+          "Computing professionals work in a global context. Systems built in one country affect users worldwide and interact with different legal systems and cultural norms.",
+          "Cross-border data flows: data collected in Europe is subject to GDPR even if processed in the U.S. Privacy Shield and Standard Contractual Clauses govern international data transfers.",
+          "Technology export controls: powerful encryption, surveillance software, and AI tools are subject to export restrictions. Selling facial recognition technology to authoritarian governments raises serious ethical concerns.",
+          "Offshore development and ethical standards: software developed in countries with different labor laws or ethical cultures must still meet the ethical standards of the jurisdiction where it will be used.",
+          "Digital colonialism: concerns that dominant technology platforms from wealthy countries impose their norms, extract data from, and crowd out local alternatives in developing countries.",
+          "ACM Code applies globally: the obligation to act in the public interest and avoid harm applies regardless of where the software is developed or deployed."
+        ]
+      },
+      {
+        heading: "Key Terms — Chapter 9",
+        points: [
+          "ACM Code of Ethics — Professional ethics guidelines for computing professionals.",
+          "Whistleblowing — Reporting organizational wrongdoing to parties who can act on it.",
+          "Product Liability — Manufacturer's legal responsibility for harms from defective products.",
+          "EULA — End User License Agreement; typically disclaims warranties.",
+          "Strict Liability — Liability without requiring proof of negligence.",
+          "Conflict of Interest — Tension between personal/employer interests and professional duties.",
+          "Roger Boisjoly — Engineer who warned NASA about Challenger O-rings; overruled.",
+          "Professional Judgment — Independent ethical assessment beyond following instructions.",
+          "Dual-Use Technology — Technology that can serve both beneficial and harmful purposes."
+        ]
+      }
+    ],
     topics: [
       {
         id: "9.1",

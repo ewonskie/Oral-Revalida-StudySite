@@ -178,17 +178,32 @@
       <button class="modal-close" id="modal-close" aria-label="Close">✕</button>
     </div>
     <div class="modal-body">
-      <div class="speech-timer-row">
-        <span class="timer-badge" id="speech-timer-badge">⏱ 2:00</span>
-        <span class="wpm-note">~140 words/min · 2 min read</span>
-      </div>
+      <p class="wpm-note" style="margin-bottom:14px">~140 words/min · 2 min read</p>
       <div class="speech-text" id="speech-text"></div>
     </div>
     <div class="modal-footer">
       <button class="btn-tts" id="tts-btn">🔊 Read Aloud</button>
       <button class="btn-tts-stop hidden" id="tts-stop-btn">⏹ Stop Reading</button>
+      <button class="btn-timer-open" id="open-timer-btn">⏱ Practice Timer</button>
       <button class="btn-primary" id="mark-studied-btn">✅ Mark as Studied</button>
     </div>
+  </div>
+</div>
+
+<!-- ═══════════════════════ TIMER POPUP ═══════════════════════ -->
+<div id="timer-popup" class="timer-popup hidden" role="dialog" aria-label="Practice Timer">
+  <div class="timer-popup-header">
+    <span class="timer-popup-title">⏱ Practice Timer</span>
+    <button class="timer-popup-close" id="timer-popup-close" aria-label="Close timer">✕</button>
+  </div>
+  <div class="timer-display" id="timer-display">2:00</div>
+  <div class="timer-track-wrap">
+    <div class="timer-track"><div class="timer-track-fill" id="timer-track-fill"></div></div>
+  </div>
+  <div class="timer-popup-actions">
+    <button class="btn-timer-action" id="timer-start-btn">▶ Start</button>
+    <button class="btn-timer-action btn-timer-pause hidden" id="timer-stop-btn">⏸ Pause</button>
+    <button class="btn-timer-action btn-timer-reset hidden" id="timer-reset-btn">↺ Reset</button>
   </div>
 </div>
 

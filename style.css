@@ -306,7 +306,63 @@ a { color: var(--accent); text-decoration: none; }
 .ch-header-text h2 { font-size: 1.5rem; font-weight: 700; }
 .ch-header-text p { color: var(--text-muted); font-size: 0.88rem; margin-top: 4px; }
 .ch-overview { color: var(--text-muted); font-size: 0.9rem; line-height: 1.7; }
-.ch-speech-btn-row { margin-top: 1rem; }
+.ch-speech-btn-row { margin-top: 1rem; display: flex; gap: 10px; flex-wrap: wrap; }
+
+/* ── Chapter Notes Panel ─────────────────────── */
+.chapter-notes-panel {
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: var(--radius);
+  padding: 28px 32px;
+  margin-bottom: 28px;
+  animation: fadeIn 0.25s ease;
+}
+.notes-panel-header {
+  display: flex; align-items: center; justify-content: space-between;
+  margin-bottom: 24px;
+  padding-bottom: 16px;
+  border-bottom: 1px solid var(--border);
+}
+.notes-panel-header h3 {
+  font-size: 1.1rem; font-weight: 700;
+}
+.notes-close-btn {
+  font-size: 0.8rem; font-weight: 600;
+  color: var(--text-muted);
+  background: var(--bg3); border: 1px solid var(--border);
+  border-radius: var(--radius-sm);
+  padding: 5px 12px;
+  transition: background var(--transition), color var(--transition);
+}
+.notes-close-btn:hover { background: var(--border); color: var(--text); }
+.notes-section {
+  margin-bottom: 24px;
+}
+.notes-section:last-child { margin-bottom: 0; }
+.notes-section-heading {
+  font-size: 0.82rem; font-weight: 700;
+  text-transform: uppercase; letter-spacing: 0.07em;
+  color: var(--accent);
+  margin-bottom: 12px;
+  padding-bottom: 6px;
+  border-bottom: 1px solid var(--border);
+}
+.notes-points-list {
+  list-style: none;
+  display: flex; flex-direction: column; gap: 8px;
+}
+.notes-points-list li {
+  display: flex; gap: 10px; align-items: flex-start;
+  font-size: 0.875rem; color: var(--text-muted);
+  line-height: 1.65;
+}
+.notes-points-list li::before {
+  content: '▸';
+  color: var(--accent);
+  flex-shrink: 0;
+  font-size: 0.75rem;
+  margin-top: 4px;
+}
 
 /* ── Topics List ────────────────────────────── */
 .topics-list { display: flex; flex-direction: column; gap: 14px; }
@@ -532,16 +588,6 @@ a { color: var(--accent); text-decoration: none; }
 }
 .modal-close:hover { background: var(--danger); color: #fff; }
 .modal-body { padding: 24px; overflow-y: auto; flex: 1; }
-.speech-timer-row {
-  display: flex; align-items: center; gap: 12px;
-  margin-bottom: 16px;
-}
-.timer-badge {
-  background: var(--accent-glow); color: var(--accent);
-  border: 1px solid var(--accent);
-  border-radius: 999px; padding: 4px 12px;
-  font-size: 0.8rem; font-weight: 700;
-}
 .wpm-note { font-size: 0.75rem; color: var(--text-dim); }
 .speech-text {
   font-size: 0.95rem; line-height: 1.85;
@@ -549,6 +595,89 @@ a { color: var(--accent); text-decoration: none; }
   white-space: pre-wrap;
 }
 .speech-text .highlight-word { background: var(--accent-glow); color: var(--accent); border-radius: 2px; }
+
+/* ── Timer Popup ──────────────────────────────── */
+.timer-popup {
+  position: fixed;
+  bottom: 32px; right: 32px;
+  z-index: 600;
+  background: var(--bg2);
+  border: 1px solid var(--border);
+  border-radius: 20px;
+  padding: 24px 28px 22px;
+  box-shadow: var(--shadow);
+  min-width: 220px;
+  text-align: center;
+  animation: popIn 0.2s ease;
+}
+@keyframes popIn {
+  from { opacity: 0; transform: scale(0.88) translateY(12px); }
+  to   { opacity: 1; transform: scale(1)   translateY(0); }
+}
+.timer-popup-header {
+  display: flex; align-items: center; justify-content: space-between;
+  margin-bottom: 16px;
+}
+.timer-popup-title {
+  font-size: 0.78rem; font-weight: 700; text-transform: uppercase;
+  letter-spacing: 0.07em; color: var(--text-muted);
+}
+.timer-popup-close {
+  font-size: 0.85rem; color: var(--text-dim);
+  padding: 2px 6px; border-radius: 6px;
+  transition: background var(--transition), color var(--transition);
+}
+.timer-popup-close:hover { background: var(--danger); color: #fff; }
+.timer-display {
+  font-size: 3.6rem; font-weight: 800; line-height: 1;
+  color: var(--accent); letter-spacing: -2px;
+  margin-bottom: 14px;
+  transition: color 0.3s;
+}
+.timer-display.timer-warn { color: var(--warn); }
+.timer-display.timer-done { color: var(--danger); animation: timerPulse 0.6s ease-in-out infinite; }
+.timer-track-wrap { margin-bottom: 18px; }
+.timer-track {
+  height: 6px; background: var(--bg3);
+  border-radius: 999px; overflow: hidden;
+}
+.timer-track-fill {
+  height: 100%; background: var(--accent);
+  border-radius: 999px;
+  width: 100%;
+  transition: width 1s linear, background 0.3s;
+}
+.timer-track-fill.timer-warn { background: var(--warn); }
+.timer-track-fill.timer-done { background: var(--danger); }
+.timer-popup-actions {
+  display: flex; gap: 8px; justify-content: center;
+}
+.btn-timer-action {
+  background: var(--accent); color: #fff;
+  border-radius: var(--radius-sm);
+  padding: 8px 18px; font-size: 0.82rem; font-weight: 600;
+  transition: opacity var(--transition);
+}
+.btn-timer-action:hover { opacity: 0.85; }
+.btn-timer-pause {
+  background: var(--bg3); color: var(--text); border: 1px solid var(--border);
+}
+.btn-timer-pause:hover { background: var(--border); opacity: 1; }
+.btn-timer-reset {
+  background: var(--bg3); color: var(--text-muted); border: 1px solid var(--border);
+}
+.btn-timer-reset:hover { background: var(--border); opacity: 1; }
+.btn-timer-open {
+  background: var(--bg3); border: 1px solid var(--border);
+  color: var(--text); border-radius: var(--radius-sm);
+  padding: 9px 16px; font-size: 0.85rem; font-weight: 600;
+  transition: background var(--transition);
+}
+.btn-timer-open:hover { background: var(--border); }
+@keyframes timerPulse {
+  0%, 100% { opacity: 1; }
+  50% { opacity: 0.5; }
+}
 .modal-footer {
   padding: 16px 24px; border-top: 1px solid var(--border);
   display: flex; gap: 10px; align-items: center; flex-wrap: wrap;
@@ -580,6 +709,7 @@ a { color: var(--accent); text-decoration: none; }
 .toast.hidden { display: none; }
 .toast.success { border-color: var(--success); color: var(--success); }
 .toast.error { border-color: var(--danger); color: var(--danger); }
+.toast.warn { border-color: var(--warn); color: var(--warn); }
 @keyframes slideInRight { from { opacity: 0; transform: translateX(20px); } to { opacity: 1; transform: translateX(0); } }
 
 /* ── Utilities ───────────────────────────────── */
